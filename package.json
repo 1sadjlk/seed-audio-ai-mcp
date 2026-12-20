@@ -1,0 +1,31 @@
+{
+  "name": "seed-audio-ai-mcp",
+  "version": "1.0.0",
+  "description": "Seed Audio AI remote MCP server: search 153 CC0-1.0 field recordings and get preview URLs.",
+  "homepage": "https://seedaud.io",
+  "author": "Seed Audio AI <support@seedaud.io>",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skills",
+    "audio",
+    "sound-effects",
+    "field-recordings",
+    "cc0",
+    "text-to-speech"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "icon": "./icon.svg",
+      "locales": {
+        "en": "./locale/en.json",
+        "zh-CN": "./locale/zh-CN.json"
+      },
+      "detail": "./docs/DETAIL.md"
+    }
+  }
+}

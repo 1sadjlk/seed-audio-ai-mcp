@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seed Audio AI MCP Server &amp; Local Browser Audio Tools</title>
+  <meta name="description" content="Zero-auth remote Streamable HTTP MCP server for 153 CC0-1.0 field recordings plus 14 free local browser audio tools and Seed Audio 1.5." />
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:780px;margin:40px auto;padding:0 20px;line-height:1.65;color:#1c1917;background:#faf8f5}
+    h1,h2{color:#111} a{color:#c93818;font-weight:600} pre{background:#f1ede6;padding:14px;border-radius:8px;overflow:auto}
+    .card{background:#fff;border:1px solid #e7e2d8;border-radius:12px;padding:20px;margin:18px 0}
+  </style>
+</head>
+<body>
+  <h1>Seed Audio AI MCP Server</h1>
+  <p>A stateless Streamable HTTP Model Context Protocol server at <code>https://seedaud.io/mcp/</code> (Official MCP Registry: <code>io.seedaud/seed-audio-ai</code>) for searching 153 verified <code>CC0-1.0</code> real field recordings with zero authentication.</p>
+  <div class="card">
+    <h2>Live Browser Tools</h2>
+    <ul>
+      <li><a href="https://seedaud.io/">AI audio generator</a> — Create multi-layered scene audio, dialogue, and soundscapes with Seed Audio 1.5.</li>
+      <li><a href="https://seedaud.io/text-to-speech/">text to speech</a> — Generate multilingual voiceovers and permission-aware voice clones.</li>
+      <li><a href="https://seedaud.io/sound-effects/">free sound effects library</a> — Browse 153 CC0-1.0 real field recordings and 1,110 synthesized sound effects.</li>
+      <li><a href="https://seedaud.io/vocal-remover/">vocal remover</a> &amp; <a href="https://seedaud.io/mp3-to-midi/">MP3 to MIDI</a> — Part of 14 free local browser audio utilities running on-device with WebGPU and CPU/WASM fallback.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>MCP Client Configuration</h2>
+<pre>{
+  "mcpServers": {
+    "seed-audio-ai": {
+      "type": "http",
+      "url": "https://seedaud.io/mcp/"
+    }
+  }
+}</pre>
+    <p>Read-only tools: <code>search_sounds</code> (query, category, locale en/zh, offset, limit 1-20) and <code>get_sound</code> (id, locale).</p>
+  </div>
+  <p>Support: <a href="mailto:support@seedaud.io">support@seedaud.io</a> · License: MIT · Independent third-party service.</p>
+</body>
+</html>

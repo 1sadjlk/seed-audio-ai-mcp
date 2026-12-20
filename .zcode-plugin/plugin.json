@@ -1,0 +1,13 @@
+{
+  "name": "seed-audio-ai",
+  "version": "1.0.0",
+  "icon": "assets/icon.png",
+  "author": "Seed Audio AI",
+  "homepage": "https://seedaud.io",
+  "description": "Seed Audio AI remote MCP server: search 153 CC0-1.0 field recordings and get preview URLs.",
+  "description_i18n": {
+    "en": "Seed Audio AI remote MCP server: search 153 CC0-1.0 field recordings and get preview URLs.",
+    "zh-CN": "Seed Audio AI 免费远程 MCP：中英文检索 153 条 CC0-1.0 实录音效，获取详情与试听链接。"
+  },
+  "mcpServers": "./.mcp.json"
+}

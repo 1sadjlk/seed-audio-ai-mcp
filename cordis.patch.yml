@@ -1,0 +1,7 @@
+plugins:
+  '@deepseek-ai/dsh-mcp-client':
+    servers:
+      seedaudio:
+        transport: streamable-http
+        url: https://seedaud.io/mcp/
+        failOnStartupError: false
